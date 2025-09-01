@@ -1,0 +1,119 @@
+:where([class^="ri-"])::before { content: "\f3c2"; }
+body {
+font-family: 'Inter', sans-serif;
+cursor: none;
+overflow-x: hidden;
+}
+.custom-cursor {
+position: fixed;
+width: 20px;
+height: 20px;
+background: linear-gradient(135deg, #e11d48, #f97316);
+border-radius: 50%;
+pointer-events: none;
+z-index: 9999;
+transition: transform 0.1s ease;
+mix-blend-mode: difference;
+}
+.cursor-hover {
+transform: scale(2);
+}
+.glass-effect {
+backdrop-filter: blur(20px);
+background: rgba(255, 255, 255, 0.1);
+border: 1px solid rgba(255, 255, 255, 0.2);
+}
+.hero-bg {
+background: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #334155 100%);
+position: relative;
+overflow: hidden;
+}
+.hero-bg::before {
+content: '';
+position: absolute;
+top: 0;
+left: 0;
+right: 0;
+bottom: 0;
+background: url('https://readdy.ai/api/search-image?query=luxury%20sports%20car%20showroom%20interior%20with%20dramatic%20lighting%2C%20modern%20minimalist%20design%2C%20dark%20ambient%20atmosphere%2C%20professional%20automotive%20photography%2C%20high-end%20dealership%2C%20sleek%20surfaces%2C%20ambient%20blue%20and%20red%20lighting&width=1920&height=1080&seq=hero-bg&orientation=landscape') center/cover;
+opacity: 0.3;
+}
+.floating-nav {
+animation: float 6s ease-in-out infinite;
+}
+@keyframes float {
+0%, 100% { transform: translateY(0px); }
+50% { transform: translateY(-10px); }
+}
+.car-viewer {
+background: radial-gradient(circle at center, #1e293b 0%, #0f172a 100%);
+border-radius: 20px;
+position: relative;
+overflow: hidden;
+}
+.spec-card {
+transition: all 0.3s ease;
+}
+.spec-card:hover {
+transform: translateY(-5px);
+}
+.progress-bar {
+position: fixed;
+top: 0;
+left: 0;
+height: 4px;
+background: linear-gradient(90deg, #e11d48, #f97316);
+z-index: 1000;
+transform-origin: left;
+}
+.loading-spinner {
+width: 60px;
+height: 60px;
+border: 3px solid rgba(225, 29, 72, 0.2);
+border-top: 3px solid #e11d48;
+border-radius: 50%;
+animation: spin 1s linear infinite;
+}
+@keyframes spin {
+0% { transform: rotate(0deg); }
+100% { transform: rotate(360deg); }
+}
+.performance-badge {
+background: linear-gradient(135deg, #e11d48, #f97316);
+color: white;
+padding: 0.5rem 1rem;
+border-radius: 20px;
+font-weight: 600;
+font-size: 0.875rem;
+}
+.interactive-hotspot {
+position: absolute;
+width: 20px;
+height: 20px;
+background: #e11d48;
+border-radius: 50%;
+animation: pulse 2s infinite;
+cursor: pointer;
+}
+@keyframes pulse {
+0% { box-shadow: 0 0 0 0 rgba(225, 29, 72, 0.7); }
+70% { box-shadow: 0 0 0 10px rgba(225, 29, 72, 0); }
+100% { box-shadow: 0 0 0 0 rgba(225, 29, 72, 0); }
+}
+.car-model-card {
+background: linear-gradient(135deg, rgba(255,255,255,0.1), rgba(255,255,255,0.05));
+backdrop-filter: blur(20px);
+border: 1px solid rgba(255,255,255,0.1);
+transition: all 0.3s ease;
+}
+.car-model-card:hover {
+transform: translateY(-10px);
+box-shadow: 0 20px 40px rgba(225, 29, 72, 0.2);
+}
+.navbar {
+    left: 35%;
+}
+.img-car {
+    min-height: 100%;
+    border-radius: none  !important;
+}
